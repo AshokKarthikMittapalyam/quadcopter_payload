@@ -134,7 +134,8 @@ force, payload release time) will be added here.
 
 | Path | Content |
 |---|---|
-| [`simulation/3dxml/`](simulation/3dxml/) | 3DXML exports of the frame and the gripper mechanism |
+| [`Deploy_Mechanism.3dxml`](simulation/3dxml/Deploy_Mechanism.3dxml) | Gripper release mechanism: assembly and Motion Design model |
+| [`sim_quad_frame_generative_design.3dxml`](https://github.com/AshokKarthikMittapalyam/quadcopter_payload/releases/latest) | Frame generative design study (107 MB, attached to the latest release because of GitHub's 100 MB file limit) |
 | [`model/parameters.md`](model/parameters.md) | All parameters and assumptions |
 | [`model/SIM_PLAN.md`](model/SIM_PLAN.md) | Motion Design model and the simulation phases |
 | [`cad/concept/`](cad/concept/) | Gripper and gear drawings, generative design setup |
