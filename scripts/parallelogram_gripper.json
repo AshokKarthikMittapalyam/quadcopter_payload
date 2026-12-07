@@ -1,0 +1,95 @@
+{
+  "gear_pivot_A_mm": [
+    -9.0,
+    0.0
+  ],
+  "idle_pivot_A_mm": [
+    -17.0,
+    8.0
+  ],
+  "pinion_centre_mm": [
+    -10.0,
+    13.68
+  ],
+  "link_length_mm": 24.0,
+  "ground_link_G_to_I_mm": [
+    -8.0,
+    8.0,
+    11.31
+  ],
+  "closed_crank_deg": 5.98,
+  "release_crank_deg": -1.19,
+  "open_crank_deg": -25.0,
+  "release_servo_travel_deg": 14.3,
+  "full_servo_travel_deg": 62.0,
+  "lip_gap_closed_mm": 3.0,
+  "lip_gap_open_mm": 28.3,
+  "P1_closed_mm": [
+    -6.5,
+    -23.87
+  ],
+  "P2_closed_mm": [
+    -14.5,
+    -15.87
+  ],
+  "P1_open_mm": [
+    -19.14,
+    -21.75
+  ],
+  "P2_open_mm": [
+    -27.14,
+    -13.75
+  ],
+  "pad_vertical_travel_mm": 2.12,
+  "bead_centre_z_closed_mm": -36.16,
+  "lip_top_z_closed_mm": -39.87,
+  "singularity_margin_deg": 39.0,
+  "load_N": 19.62,
+  "bead_contact_angle_deg": 22.0,
+  "hold_torque_servo_LF2_Nm": 0.1192,
+  "hold_torque_servo_1g_Nm": 0.0596,
+  "servo_margin_LF2": 7.7,
+  "pad_outline_rel_P1": [
+    [
+      -10.5,
+      10.5
+    ],
+    [
+      -5.5,
+      10.5
+    ],
+    [
+      2.5,
+      2.5
+    ],
+    [
+      1.0,
+      -1.0
+    ],
+    [
+      1.0,
+      -15.2
+    ],
+    [
+      5.0,
+      -16.0
+    ],
+    [
+      5.0,
+      -19.5
+    ],
+    [
+      -3.0,
+      -19.5
+    ],
+    [
+      -3.0,
+      -2.0
+    ],
+    [
+      -10.5,
+      5.5
+    ]
+  ],
+  "gripper_depth_below_adapter_mm": 71.4
+}

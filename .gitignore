@@ -1,0 +1,28 @@
+# Local helper scripts (scratch, contain local machine paths)
+.agent-scripts/
+
+# Local agent context
+AGENTS.md
+.cursor/
+
+# Raw solver logs carry local machine paths
+*.spck
+Solver*.output/
+
+# Videos are hosted externally
+*.mp4
+*.avi
+
+# Superseded concept images (single-pawl latch, over-centre two-finger lock, first gear latch)
+cad/concept/latch_*.png
+cad/concept/two_finger_*.png
+cad/concept/gear_latch*.png
+cad/concept/drone_layout.png
+
+# Python
+__pycache__/
+.venv/
+
+# OS
+Thumbs.db
+desktop.ini

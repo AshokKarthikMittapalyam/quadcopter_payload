@@ -1,0 +1,16 @@
+{
+  "LC1 hover loaded": {
+    "thrust_per_motor_N": 6.13,
+    "payload_at_latch_N": 9.81
+  },
+  "LC2 full throttle x1.5": {
+    "thrust_per_motor_N": 18.39,
+    "payload_at_latch_N": 29.43
+  },
+  "LC3 flat landing": {
+    "per_leg_N": 18.75
+  },
+  "LC4 one-leg landing": {
+    "one_leg_N": 75.0
+  }
+}

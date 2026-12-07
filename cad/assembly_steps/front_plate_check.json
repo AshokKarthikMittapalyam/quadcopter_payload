@@ -1,0 +1,183 @@
+{
+  "front_plate": {
+    "y": [
+      -10.0,
+      -7.0
+    ],
+    "z": [
+      -6.0,
+      25.03
+    ],
+    "width": 40.0,
+    "idle_boss_R": 4.5,
+    "holes_d3": [
+      [
+        -9.0,
+        0.0
+      ],
+      [
+        9.0,
+        0.0
+      ],
+      [
+        -17.0,
+        8.0
+      ],
+      [
+        17.0,
+        8.0
+      ]
+    ],
+    "outline": [
+      [
+        -20.0,
+        -6.0
+      ],
+      [
+        20.0,
+        -6.0
+      ],
+      [
+        20.0,
+        4.646
+      ],
+      [
+        20.38,
+        5.03
+      ],
+      [
+        20.712,
+        5.456
+      ],
+      [
+        20.99,
+        5.92
+      ],
+      [
+        21.211,
+        6.413
+      ],
+      [
+        21.371,
+        6.929
+      ],
+      [
+        21.468,
+        7.461
+      ],
+      [
+        21.5,
+        8.0
+      ],
+      [
+        21.468,
+        8.539
+      ],
+      [
+        21.371,
+        9.071
+      ],
+      [
+        21.211,
+        9.587
+      ],
+      [
+        20.99,
+        10.08
+      ],
+      [
+        20.712,
+        10.544
+      ],
+      [
+        20.38,
+        10.97
+      ],
+      [
+        20.0,
+        11.354
+      ],
+      [
+        20.0,
+        25.03
+      ],
+      [
+        -20.0,
+        25.03
+      ],
+      [
+        -20.0,
+        11.354
+      ],
+      [
+        -20.38,
+        10.97
+      ],
+      [
+        -20.712,
+        10.544
+      ],
+      [
+        -20.99,
+        10.08
+      ],
+      [
+        -21.211,
+        9.587
+      ],
+      [
+        -21.371,
+        9.071
+      ],
+      [
+        -21.468,
+        8.539
+      ],
+      [
+        -21.5,
+        8.0
+      ],
+      [
+        -21.468,
+        7.461
+      ],
+      [
+        -21.371,
+        6.929
+      ],
+      [
+        -21.211,
+        6.413
+      ],
+      [
+        -20.99,
+        5.92
+      ],
+      [
+        -20.712,
+        5.456
+      ],
+      [
+        -20.38,
+        5.03
+      ],
+      [
+        -20.0,
+        4.646
+      ]
+    ]
+  },
+  "clearances_mm": {
+    "Idle pin hole edge to boss edge": 3.0,
+    "Idle pin hole edge to gear pin hole edge": 8.31,
+    "Gear pin hole edge to plate bottom": 4.5,
+    "Gear pin hole edge to plate side": 9.5,
+    "Idle link to front plate (y gap)": 0.5,
+    "P2 pin e-clip to plate bottom edge (z, all positions)": 4.75,
+    "P1 pin to plate bottom edge (z, all positions)": 14.25,
+    "Top plate M3 hole edge to front plate face (y)": 4.3,
+    "Finger outline to idle pin (all positions)": 19.21,
+    "Finger outline to gear pin (all positions)": 12.2,
+    "Idle link centre line to gear pin (all positions)": 3.12
+  }
+}

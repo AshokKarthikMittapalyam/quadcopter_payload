@@ -1,0 +1,86 @@
+{
+  "assumed_servo_MEASURE": {
+    "boss_h": 1.5,
+    "spline_l": 4.0,
+    "spline_d": 5.8,
+    "case_top_to_flange": 10.0,
+    "ear_pattern": [
+      49.5,
+      10.0
+    ]
+  },
+  "rear_plate": {
+    "y": [
+      15.5,
+      18.5
+    ],
+    "x": [
+      -20.0,
+      20.0
+    ],
+    "z": [
+      -14.0,
+      25.03
+    ],
+    "ear_band_x": [
+      -28.4,
+      29.1
+    ],
+    "ear_band_z": [
+      4.68,
+      22.68
+    ],
+    "shaft_hole": 11.0,
+    "holes": {
+      "gear_pins_d3": [
+        [
+          -9,
+          0
+        ],
+        [
+          9,
+          0
+        ]
+      ],
+      "shaft": [
+        -10.0,
+        13.68
+      ],
+      "ears_d3.5": [
+        [
+          -24.4,
+          8.68
+        ],
+        [
+          -24.4,
+          18.68
+        ],
+        [
+          25.1,
+          8.68
+        ],
+        [
+          25.1,
+          18.68
+        ]
+      ]
+    }
+  },
+  "clearances_mm": {
+    "Shaft hole edge to top plate underside": 5.85,
+    "Shaft hole edge to plate side edge (x = -20)": 4.5,
+    "Shaft hole edge to gear-A pin hole edge": 6.72,
+    "Gear pin hole edge to plate bottom": 12.5,
+    "Gear pin hole edge to plate side": 9.5,
+    "Ear hole edge to band edge (z)": 2.25,
+    "Ear hole edge to band end (x)": 2.25,
+    "Servo case top to top plate underside": 1.5,
+    "Gear face to rear plate (y)": 0.5,
+    "Gear B tip to plate side (x)": 1.25,
+    "Gear tip to plate bottom (z)": 4.25,
+    "Pinion neck to gear A tip circle (radial)": 0.47,
+    "Pinion hub to shaft hole (radial)": 0.5,
+    "Spline engagement in pinion (y)": 3.8,
+    "Spline tip to pinion front face (y)": 6.0
+  }
+}
